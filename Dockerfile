@@ -1,4 +1,4 @@
-FROM node:26.11.1-alpine@sha256:143494b1da2945f061539253adc65e4f1569ddf07da2d384c022c791a9d90a4a AS web
+FROM node:26.15.0-alpine@sha256:86e5f875d14818ce8131f24a3e8936c20694140045b8f03b645e60534852424e AS web
 WORKDIR /web
 # Node 26 no longer bundles corepack: install pnpm from the registry tarball and fail closed
 # unless its sha512 matches package.json "packageManager" (keep PNPM_SHA512 in sync).
